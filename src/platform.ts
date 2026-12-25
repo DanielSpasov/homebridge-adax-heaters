@@ -8,7 +8,7 @@ import type {
 import { AdaxApi, AdaxError, type AdaxRoom } from "./adaxApi.js";
 import { RoomThermostat } from "./roomThermostat.js";
 
-export const PLUGIN_NAME = "homebridge-adax-heaters";
+const PLUGIN_NAME = "homebridge-adax-heaters";
 export const PLATFORM_NAME = "AdaxHeaters";
 
 const MAX_BACKOFF_MS = 15 * 60_000;

@@ -11,7 +11,7 @@ export interface AdaxRoom {
   temperature?: number | null;
 }
 
-export interface RoomCommand {
+interface RoomCommand {
   id: number;
   heatingEnabled: boolean;
   targetTemperature?: number;

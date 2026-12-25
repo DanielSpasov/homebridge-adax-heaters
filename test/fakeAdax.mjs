@@ -5,7 +5,6 @@ export async function startFakeAdax() {
   const adax = {
     fail: 0,
     logins: 0,
-    reads: 0,
     validToken: "",
     commands: [],
     controlStatus: "OK",
@@ -32,7 +31,6 @@ export async function startFakeAdax() {
       return reply(401, {});
     }
     if (req.url === "/rest/v1/content/") {
-      adax.reads++;
       return reply(200, { rooms: adax.rooms });
     }
     const { rooms } = JSON.parse(body);
