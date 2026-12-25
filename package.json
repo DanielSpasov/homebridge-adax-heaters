@@ -2,9 +2,16 @@
   "name": "homebridge-adax-heaters",
   "displayName": "Adax Heaters",
   "version": "0.1.0",
-  "private": true,
   "description": "Shows and controls Adax heaters in Apple Home, one thermostat per room.",
   "license": "MIT",
+  "homepage": "https://github.com/DanielSpasov/homebridge-adax-heaters#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielSpasov/homebridge-adax-heaters.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DanielSpasov/homebridge-adax-heaters/issues"
+  },
   "type": "module",
   "main": "dist/index.js",
   "files": [

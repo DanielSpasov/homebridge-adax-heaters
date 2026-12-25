@@ -6,22 +6,16 @@ This is an early version and is not affiliated with or endorsed by Adax. It uses
 the [Adax cloud API](https://adax.no/en/wi-fi/api-development/), so it needs an
 internet connection and heaters set up in the Adax WiFi app.
 
+## Install
+
+In the Homebridge UI, open **Plugins**, search for "Adax Heaters" and install
+`homebridge-adax-heaters`. Then fill in the plugin's settings, which explain where
+to find your Adax client ID and password, and restart Homebridge.
+
 ## Try it separately
 
 Fill in `.env` (see `.env.example`), then run `npm run dev`. This starts a second
 Homebridge named "Adax Test" with its own pairing code. It controls the real heaters.
-
-## Install in your main Homebridge
-
-Run `npm pack` and copy the `.tgz` file to the Homebridge machine. Install it with
-npm into the folder that machine uses for plugins; on Raspberry Pi and Debian
-installs that is normally `/var/lib/homebridge`:
-
-    npm --prefix /var/lib/homebridge install /var/lib/homebridge/homebridge-adax-heaters-0.1.0.tgz
-
-Keep the `.tgz` there, since npm refers back to it. `hb-service add` does not work
-here: it only installs plugins published on npm. Then fill in the plugin's
-settings and restart Homebridge.
 
 ## Good to know
 
