@@ -1,0 +1,34 @@
+{
+  "name": "homebridge-adax-heaters",
+  "displayName": "Adax Heaters",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shows and controls Adax heaters in Apple Home, one thermostat per room.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "config.schema.json"
+  ],
+  "keywords": [
+    "homebridge-plugin",
+    "adax"
+  ],
+  "engines": {
+    "node": "^22.20.0 || ^24 || ^26",
+    "homebridge": "^1.8.0 || ^2.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "dev": "npm run build && node dev.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "homebridge": "^2.6.0",
+    "typescript": "^7.1.2"
+  }
+}

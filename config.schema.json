@@ -1,0 +1,35 @@
+{
+  "pluginAlias": "AdaxHeaters",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "In the Adax WiFi app, open **Account → Remote user client API → Add Credential** and copy the generated password. The client ID is the number shown in the Account tab.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "Adax Heaters",
+        "required": true
+      },
+      "clientId": {
+        "title": "Client ID",
+        "type": "string",
+        "required": true
+      },
+      "clientSecret": {
+        "title": "Client password",
+        "type": "string",
+        "required": true,
+        "x-schema-form": { "type": "password" }
+      },
+      "pollInterval": {
+        "title": "Refresh interval (seconds)",
+        "type": "integer",
+        "default": 60,
+        "minimum": 30,
+        "maximum": 3600
+      }
+    }
+  }
+}
