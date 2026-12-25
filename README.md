@@ -26,8 +26,8 @@ settings and restart Homebridge.
 ## Good to know
 
 - Readings refresh every 60 seconds by default.
-- A change made in Home reaches Adax within seconds, but the heater itself can take
-  3-5 minutes to follow.
+- A change made in Home reaches Adax within seconds, but the heater can take a few
+  minutes to follow, depending on your network.
 - "No Response" means there is no recent reading from Adax.
 - Adax does not report power draw, so "heating" means the room is below its target.
 - A target set while heating is off is applied when it is turned on again.
